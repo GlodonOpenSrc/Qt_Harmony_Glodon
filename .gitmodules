@@ -1,0 +1,3 @@
+[submodule "qt-openharmony"]
+	path = qt-openharmony
+	url = https://gitcode.com/openharmony-sig/qt.git
